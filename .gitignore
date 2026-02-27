@@ -1,0 +1,21 @@
+# Ignore large media files
+*.MOV
+*.mp4
+*.MP4
+*.avi
+*.mkv
+
+# Dependencies
+vendor/
+node_modules/
+
+# Environment files
+.env
+
+# System files
+Thumbs.db
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
